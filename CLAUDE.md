@@ -54,6 +54,11 @@ claro da Inpasa só vale para material existente da Inpasa. Exceção: peças da
 Imagens desenhadas saem do Codex (ChatGPT) pelo Mac mini (`~/bin/gerar_imagem.sh`); pedir
 pela ponte do Michel.
 
+Login em sites (Itiel, 10/12/2026): antes de pedir senha ou dizer que não tem acesso, usar o Google
+Chrome do Mac mini pela ponte do Michel (macOS MCP). Em "Quem está usando o Chrome?", escolher o 1º
+perfil "Itiel Cerkunvis G..." e clicar no atalho (Instagram, Citrix, WhatsApp, Assinador Inpasa...):
+abre já logado, sem senha. Publicar e enviar continuam exigindo o "pode" do Itiel.
+
 # TesteItiel
 
 Materiais da clínica **New Derm**. Antes de criar qualquer peça visual (tabela de preços,
