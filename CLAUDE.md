@@ -43,7 +43,7 @@ ferramenta. Cada assunto aberto vem depois do 👉 com até 5 caracteres e retic
 (ex.: "☁️ AG-N2 Email 👉 Rembe… Gleys…"); um único 👉 para todos. Um assunto só sai quando o Itiel disser
 que AQUELE está finalizado, concluído ou encerrado por hoje ("esse ponto está finalizado", "essa situação
 está concluída", "tratamos até aqui hoje", "por hoje isso está concluído"); a sessão nunca tira por conta
-própria, mas pode perguntar se acabou. Sem assunto aberto, sai o 👉.
+própria, mas pode perguntar se acabou. Sem assunto aberto, sai o 👉. "Sessão liberada" dita pelo Itiel (Itiel, 11/12/2026) limpa o dedinho: saem o 👉 e todos os assuntos do título; o que ainda tiver acompanhamento continua registrado nos arquivos/memória, não no título.
 
 Identidade visual (Itiel, 30/10/2026; Instagram pessoal confirmado em 31/10/2026): toda peça nova, inclusive
 os carrosséis do Instagram pessoal do Itiel, sai no padrão escuro da ICG (fundo #0A1628, laranja #F07C1C,
