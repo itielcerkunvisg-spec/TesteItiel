@@ -50,6 +50,7 @@ os carrosséis do Instagram pessoal do Itiel, sai no padrão escuro da ICG (fund
 título serifado branco com traço laranja, logo ICG L11 branco); nunca fundo branco ou título azul. O padrão
 claro da Inpasa só vale para material existente da Inpasa. Exceção: peças da New Derm seguem
 `identidade-visual/README.md`.
+Ajuste do Itiel (11/12/2026, ☁️ AG-N5): post de família no Instagram pessoal (ex.: 20 anos de casado) sai no padrão CLARO da ICG (fundo claro, título navy serifado com traço laranja, logo ICG); o escuro da ICG fica para os posts de trabalho. Não existe padrão "Mais que Energia" para a ICG: é slogan da Inpasa.
 
 Imagens desenhadas saem do Codex (ChatGPT) pelo Mac mini (`~/bin/gerar_imagem.sh`); pedir
 pela ponte do Michel.
